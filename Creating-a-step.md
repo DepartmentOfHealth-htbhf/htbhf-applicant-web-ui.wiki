@@ -10,7 +10,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | template | string | name of the template to render the step |
 | [next](#next) | (req) => string | _optional_ a function that takes an Express JS request object and returns the path for the next step in the journey |
 | [sanitize](#sanitize) | (config, journey, step) => Express middleware | _optional_ middleware for sanitizing the incoming request | 
-| validate | (config, journey, step) => Express middleware | _optional_ middleware for validating the incoming request |
+| [validate](#validate) | (config, journey, step) => Express middleware | _optional_ middleware for validating the incoming request |
 | pageContent | ({ translate }) => {} | a function that takes a translation function and returns an object. All properties in the object are available in the step template |
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
 | behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
@@ -31,7 +31,7 @@ By default a journey will determine the next path in a journey based on the orde
 
 ### `sanitize`
 
-Allows for sanitizing the incoming request before validation or persisting data to the session. This is a function that returns an Express JS middleware function, giving access to `config`, the active `journey` and the active `step` e.g:
+Enables sanitizing the incoming request before validation or persisting data to the session. Takes the format of a function that returns Express JS middleware, giving access to `config`, the active `journey` and the active `step` e.g:
 ```
 {
   ...
@@ -40,4 +40,20 @@ Allows for sanitizing the incoming request before validation or persisting data 
     next()
   }
 }
+```
+
+### `validate`
+
+Enables validation of the incoming request. Takes the format of a function that returns Express JS middleware, giving access to `config`, the active `journey` and the active `step`.
+
+The application assumes that [`express-validator`](https://github.com/express-validator/express-validator) is used for validation e.g:
+```
+{
+  ...
+  validate: (config, journey, step) => [
+    check('firstName').isLength({ max: FIRST_NAME_MAX_LENGTH }),
+    check('firstName').not().isEmpty()
+  ]
+}
+_N.B. it is valid to return an array of middleware functions_
 ```
