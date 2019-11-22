@@ -29,9 +29,24 @@ Custom components should be created as macros inside the [`/views/macros` direct
 {% endmacro %}
 ```
 
-## Styles
+## Creating custom styles
 
-### Creating custom styles
+Custom styles are located in the [`assets/sass` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/assets/sass)
+
+#### CSS structure
+
+The application implements a rough [ITCSS](https://www.skillshare.com/site/join?teacherRef=9519033) structure for CSS. As most styles are implemented by the GOV.UK design system only the required directories have been implemented.
+
+#### CSS namespacing
+
+CSS classnames should implement a [version of BEM](https://csswizardry.com/2015/08/bemit-taking-the-bem-naming-convention-a-step-further/), using prefixes and an `htbhf-` namespace to identify the purpose of the class e.g:
+```
+// sass/components/_my-component.scss
+
+.c-htbhf-my-component {
+  ...
+} 
+``` 
 
 ### Compiling styles
 
