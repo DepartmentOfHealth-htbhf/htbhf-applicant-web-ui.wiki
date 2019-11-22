@@ -6,7 +6,9 @@ The application implements the GOV.UK design system. Visit the project website [
 
 All templates for rendering the user interface are located in the [`views` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/views).
 
-### Nunjucks
+### Components
+
+#### Nunjucks
 
 The application uses the Nunjucks templating language to implement the GOV.UK design system. Visit the website [https://mozilla.github.io/nunjucks](https://mozilla.github.io/nunjucks) for more information and documentation.
 
