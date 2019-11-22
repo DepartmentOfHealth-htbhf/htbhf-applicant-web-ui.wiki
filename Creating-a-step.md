@@ -6,6 +6,6 @@ Steps are implemented as javascript objects and registered as part of a journey.
 
 | Property  | Type    | Description                                     |
 | --------- | ------- | ----------------------------------------------- |
-| path      | string  | path to be used for the last segment of the URL |
+| path      | string  | path for the last segment of the URL            |
 
 
