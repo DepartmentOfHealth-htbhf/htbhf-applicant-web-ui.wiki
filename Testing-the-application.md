@@ -1,6 +1,7 @@
 * [Linting](#linting)
 * [Unit tests](#unit-tests)
 * [Acceptance and compatibility tests](#acceptance-and-compatibility-tests)
+* [Performance tests](#performance-tests)
 
 ## Linting
 
@@ -23,7 +24,7 @@ Files containing unit tests must use the naming convention `*.test.js`.
 
 ## Acceptance and compatibility tests
 
-Acceptance & compatibility tests are provided by a separate repository [`htbhf-acceptance-tests`](https://github.com/DepartmentOfHealth-htbhf/htbhf-acceptance-tests).
+Acceptance & compatibility tests are provided by a separate repository [`htbhf-acceptance-tests`](https://github.com/DepartmentOfHealth-htbhf/htbhf-acceptance-tests). The tests consume `features.json` to enable feature toggling. 
 
 ### Setting the acceptance tests version number
 
@@ -43,3 +44,10 @@ USE_LOCAL_ACCEPTANCE_TESTS=true
 ACCEPTANCE_TESTS_DIR=../htbhf-acceptance-tests
 ```
 
+## Performance tests
+
+Performance tests are provided by a separate repository [`htbhf-performance-tests`](https://github.com/DepartmentOfHealth-htbhf/htbhf-performance-tests). The tests consume `features.json` to enable feature toggling.
+
+### Setting the performance tests version number
+
+The application can be configured to run a certain version of `htbhf-performance-tests` by setting a version number in [`test_versions.properties`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/test_versions.properties).
