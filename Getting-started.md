@@ -1,10 +1,12 @@
 * [System requirements](#system-requirements)
+* [Setting environment variables](#setting-environment-variables)
+* [Running the application](#running-the-application)
 
 ## System requirements
 
 The application requires [Node JS](https://nodejs.org/en/), [NPM package manager](https://www.npmjs.com/get-npm) and [Redis](https://redis.io/) to be installed.
 
-## Installing Node JS and NPM
+### Installing Node JS and NPM
 
 #### Installing Node on OSX
 
