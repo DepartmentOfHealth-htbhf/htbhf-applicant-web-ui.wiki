@@ -97,7 +97,7 @@ Returns an object with `key` and `value` properties used for rendering the claim
 }
 ```
 
-### requestBody
+### `requestBody`
 
 Returns an object with key value pairs to be appended to the request body that is sent to the claimant service at the end of the journey e.g:
 ```
