@@ -8,17 +8,17 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | --------- | ---------------- | ------------------------------------------------------------------------------- |
 | `path` | string | path for the last segment of the URL (prefix with `/`) |
 | `template` | string | name of the template to render the step |
-| [`next`](#next) | (req) => string | _optional_ a function that takes an Express JS request object and returns the path for the next step in the journey |
-| [`sanitize`](#sanitize) | (config, journey, step) => Express middleware | _optional_ middleware for sanitizing the incoming request | 
-| [`validate`](#validate) | (config, journey, step) => Express middleware | _optional_ middleware for validating the incoming request |
-| [`pageContent`](#pageContent) | ({ translate }) => {} | a function that takes a translation function and returns an object. All properties in the object are available in the step template |
-| `behaviourForGet` | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
-| `behaviourForPost` | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
-| [`isNavigable`](#isNavigable) | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
-| [`contentSummary`](#contentSummary) | (req) => { key: string, value: string } | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
-| [`requestBody`](#requestBody) | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
-| `toggle` | string | _optional_ a key for feature toggling the step |
-| `shouldInvalidateReview` | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the application state should be set to IN_PROGRESS | 
+| [`next`](#next) _optional_ | (req) => string | A function that takes an Express JS request object and returns the path for the next step in the journey |
+| [`sanitize`](#sanitize) _optional_ | (config, journey, step) => Express middleware | Middleware for sanitizing the incoming request | 
+| [`validate`](#validate) _optional_ | (config, journey, step) => Express middleware | Middleware for validating the incoming request |
+| [`pageContent`](#pageContent) | ({ translate }) => {} | A function that takes a translation function and returns an object. All properties in the object are available in the step template |
+| `behaviourForGet` _optional_ | (config, journey, step) => Express middleware | Middleware that runs when a GET request is sent for the step |
+| `behaviourForPost` _optional_ | (config, journey, step) => Express middleware | Middleware that runs when a POST request is sent for the step |
+| [`isNavigable`](#isNavigable) _optional_ | (req) => boolean | A function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
+| [`contentSummary`](#contentSummary) _optional_ | (req) => { key: string, value: string } | A function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
+| [`requestBody`](#requestBody) _optional_ | (session) => {} | A function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
+| `toggle` _optional_ | string | A key for feature toggling the step |
+| `shouldInvalidateReview` _optional_ | (req) => boolean | A function that takes an Express JS request object and returns a boolean to determine if the application state should be set to IN_PROGRESS | 
 
 ### `next`
 
