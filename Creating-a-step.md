@@ -15,6 +15,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
 | behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
 | isNavigable | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
-| contentSummary | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering the CHECK_ANSWERS URL |
+| contentSummary | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
+| requestBody | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
 
 
