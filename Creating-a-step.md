@@ -1,4 +1,4 @@
-Flow based user journeys are composed of a number of **steps**. All steps are located in the [`steps` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/steps).
+Flow based user journeys are composed of one or more **steps**. All steps are located in the [`steps` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/steps).
 
 ## Schema
 
@@ -9,7 +9,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | path | string | path for the last segment of the URL (prefix with `/`) |
 | template | string | name of the template to render the step |
 | [next](#next) | (req) => string | _optional_ a function that takes an Express JS request object and returns the path for the next step in the journey |
-| sanitize | (config, journey, step) => Express middleware | _optional_ middleware for sanitizing the incoming request | 
+| [sanitize](#sanitize) | (config, journey, step) => Express middleware | _optional_ middleware for sanitizing the incoming request | 
 | validate | (config, journey, step) => Express middleware | _optional_ middleware for validating the incoming request |
 | pageContent | ({ translate }) => {} | a function that takes a translation function and returns an object. All properties in the object are available in the step template |
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
@@ -29,3 +29,15 @@ By default a journey will determine the next path in a journey based on the orde
 }
 ```
 
+### `sanitize`
+
+Allows for sanitizing the incoming request before validation or persisting data to the session. This is a function that returns an Express JS middleware function, giving access to `config`, the active `journey` and the active `step` e.g:
+```
+{
+  ...
+  sanitize: (config, journey, step) => (req, res, next) => {
+    req.body.email = req.body.name.trim()
+    next()
+  }
+}
+```
