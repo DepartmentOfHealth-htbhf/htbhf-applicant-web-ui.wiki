@@ -77,7 +77,7 @@ A page object is defined using the following schema:
 | `formData` | (requestCookie) => {} | A function that returns data to POST to the server for the page under test. The function has access to the request cookie |
 | [`issueChecks`](#issueChecks) | (url, result) => ?string [] | An array of custom test functions |
 
-#### issueChecks
+#### `issueChecks`
 
 The `issueChecks` property should be an array of issue checking functions that take the following format:
 ```
