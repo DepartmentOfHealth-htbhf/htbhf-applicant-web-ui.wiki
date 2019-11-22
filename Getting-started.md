@@ -39,7 +39,7 @@ brew services start redis
 ```
 To stop the Redis server run:
 ```
-brew services start redis
+brew services stop redis
 ```
 To check the Redis server is running run:
 ```
