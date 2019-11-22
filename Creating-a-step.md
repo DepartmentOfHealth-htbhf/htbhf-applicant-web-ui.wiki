@@ -11,8 +11,10 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | next | (req) => string | _optional_ a function that takes an Express JS request object and returns the path for the next step in the journey |
 | sanitize | (config, journey, step) => Express middleware | _optional_ middleware for sanitizing the incoming request | 
 | validate | (config, journey, step) => Express middleware | _optional_ middleware for validating the incoming request |
-| pageContent | ({ translate }) => {} | function that takes a translation function and returns an object. All properties in the object are available in the step template |
+| pageContent | ({ translate }) => {} | a function that takes a translation function and returns an object. All properties in the object are available in the step template |
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
-| behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step | 
+| behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
+| isNavigable | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
+| contentSummary | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering the CHECK_ANSWERS URL |
 
 
