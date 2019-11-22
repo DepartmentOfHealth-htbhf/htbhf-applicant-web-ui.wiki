@@ -23,18 +23,7 @@ Adding a feature toggle key to `features.json` allows the step to be **enabled**
 }
 ```
 
-### 3. Add the feature toggle key to the step in the acceptance tests
-Adding the feature toggle key to the associated step in `./src/test/common/steps/navigation/step-page-actions.js` ensures that the acceptance tests use the same feature toggles as the application:
-
-```
-{
-  page: (pages) => pages.myStep,
-  actions: async () => completeMyStepAndSubmit(),
-  toggle: 'MY_STEP_ENABLED'
-}
-```
-
-### 4. Add the feature toggle key to the step in the a11y tests
+### 3. Add the feature toggle key to the step in the a11y tests
 Adding the feature toggle key to the associated step in `./src/test/a11y/tests` ensures that the a11y tests use the same feature toggles as the application:
 
 ```
