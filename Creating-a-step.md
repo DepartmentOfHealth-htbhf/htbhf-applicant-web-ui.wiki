@@ -11,7 +11,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | [next](#next) | (req) => string | _optional_ a function that takes an Express JS request object and returns the path for the next step in the journey |
 | [sanitize](#sanitize) | (config, journey, step) => Express middleware | _optional_ middleware for sanitizing the incoming request | 
 | [validate](#validate) | (config, journey, step) => Express middleware | _optional_ middleware for validating the incoming request |
-| pageContent | ({ translate }) => {} | a function that takes a translation function and returns an object. All properties in the object are available in the step template |
+| [pageContent](#pageContent) | ({ translate }) => {} | a function that takes a translation function and returns an object. All properties in the object are available in the step template |
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
 | behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
 | isNavigable | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
@@ -55,5 +55,17 @@ The application assumes that [`express-validator`](https://github.com/express-va
     check('firstName').not().isEmpty()
   ]
 }
+```
 _N.B. it is valid to return an array of middleware functions_
+
+### `pageContent`
+
+Provides content that is accessible in the template defined on the step. The function takes a `translate` argument  to facilitate string internationalisation e.g:
+```
+{
+  ...
+  pageContent: ({ translate }) => ({
+    title: translate('myStep.title')
+  })
+}
 ```
