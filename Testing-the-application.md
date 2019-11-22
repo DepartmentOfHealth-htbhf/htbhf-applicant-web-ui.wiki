@@ -67,12 +67,27 @@ The application can be configured to run a certain version of `htbhf-performance
 
 The application uses [Pa11y](https://pa11y.org/) and [Wiremock](http://wiremock.org/) to run a11y tests.
 
-A11y tests are defined in [`test/a11y/tests` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/test/a11y/tests).
+A11y tests are defined in [`test/a11y/tests` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/test/a11y/tests). A test is defined as an array of javascript objects that represent the pages to be tested. This allows the tests to progress through a journey, iteratively testing each page.
 
-A test is defined as an array of javascript objects with the following schema:
+A page object is defined using the following schema:
 
 | Property | Type | Description |
 | -------- | ---- | ----------- |
 | `url` | string | URL of page to run a11y test against |
 | `formData` | (requestCookie) => {} | A function that returns data to POST to the server for the page under test. The function has access to the request cookie |
-| `issueChecks` | (url, result) => ?string [] | An array of custom test functions |
+| [`issueChecks`](#issueChecks) | (url, result) => ?string [] | An array of custom test functions |
+
+#### issueChecks
+
+The `issueChecks` property should be an array of issue checking functions that take the following format:
+```
+{
+ ...
+ issueChecks: [
+   (url, result) => result.documentTitle !== EXPECTED_TITLE
+     ? `Expected title to be ${EXPECTED_TITLE}, instead got ${result.documentTitle}`
+     : null
+    ]
+}
+```
+A checker function has access to the URL under test and the result object created by Pa11y. Returning a string will cause the test to record an a11y issue. If `null` is returned then no issue is recorded.
