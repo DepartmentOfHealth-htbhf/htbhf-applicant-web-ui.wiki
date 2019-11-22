@@ -1,4 +1,5 @@
 * [System requirements](#system-requirements)
+* [Installing dependencies](#installing-dependencies)
 * [Setting environment variables](#setting-environment-variables)
 * [Running the application](#running-the-application)
 
