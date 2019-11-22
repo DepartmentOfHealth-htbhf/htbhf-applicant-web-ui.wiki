@@ -15,7 +15,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
 | behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
 | [isNavigable](#isNavigable) | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
-| contentSummary | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
+| [contentSummary](#contentSummary) | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
 | requestBody | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
 | toggle | string | _optional_ a key for feature toggling the step |
 
@@ -72,10 +72,26 @@ Provides content that is accessible in the template defined on the step. The fun
 
 ### `isNavigable`
 
-By default a step is navigable by a user as long as the appropriate previous steps have been completed. Sometimes there is a requirement to enable or disable a step based on data set at another point of the journey lifecycle. `isNavigable` enables more control over when a step can be accessed. If a step's `isNavigable` function returns false then it is omitted from the journey for that particular request e.g:
+By default a step is navigable by a user as long as the appropriate previous steps have been completed. Sometimes there is a requirement to enable or disable a step based on data set at another point of the journey lifecycle.
+
+`isNavigable` enables more control over when a step can be accessed. If a step's `isNavigable` function returns false then it is omitted from the journey for that particular request e.g:
  ```
 {
   ...
   isNavigable: req => req.session.name === 'Fred'
+}
+```
+
+### `contentSummary`
+
+Returns an object with `key` and `value` properties used for rendering the claim summary on the `/check-answers` page e.g:
+ 
+```
+{
+  ...
+  contentSummary: req => ({
+    key: 'name',
+    value: req.session.claim.name
+  })
 }
 ```
