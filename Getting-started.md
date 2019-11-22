@@ -1,10 +1,17 @@
+* [System requirements](#system-requirements)
+
 ## System requirements
 
 The application requires [Node JS](https://nodejs.org/en/), [NPM package manager](https://www.npmjs.com/get-npm) and [Redis](https://redis.io/) to be installed.
 
+## Installing Node JS and NPM
+
 #### Installing Node on OSX
 
-The best way to install Node JS on OSX is via the [Homebrew package manager](https://formulae.brew.sh/formula/node).
+The best way to install Node JS on OSX is via the [Homebrew package manager](https://formulae.brew.sh/formula/node). This should install NPM by default. To install Node JS with Homebrew run:
+```
+brew install node
+```
 
 #### Managing multiple versions of Node JS
 
