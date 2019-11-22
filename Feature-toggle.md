@@ -1,4 +1,3 @@
-## Feature toggle
 It is possible to turn off any step in the app using a feature toggle key:
 
 ### 1. Add a feature toggle key to the step definition
