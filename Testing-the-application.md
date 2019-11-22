@@ -9,7 +9,7 @@ The application uses Javascript Standard Style. Visit the project website [https
 
 ## Unit tests
 
-The application uses (Tape)[https://github.com/substack/tape], (Sinon)[https://sinonjs.org/] and (Proxyquire)[https://github.com/thlorenz/proxyquire] for unit testing.
+The application uses [Tape](https://github.com/substack/tape), [Sinon](https://sinonjs.org/) and [Proxyquire](https://github.com/thlorenz/proxyquire) for unit testing.
 
 Unit tests are located adjacent to the code that they are testing. All unit tests can be started by running the command:
 ```
