@@ -2,10 +2,21 @@
 * [Unit tests](#unit-tests)
 * [Acceptance and compatibility tests](#acceptance-and-compatibility-tests)
 * [Performance tests](#performance-tests)
+* [A11y tests](#a11y-tests)
+
+The entire test suite for the application can be triggered by running the command:
+```
+npm test
+```
 
 ## Linting
 
 The application uses Javascript Standard Style. Visit the project website [https://standardjs.com](https://standardjs.com) for more information and documentation. Plugins are available for various text editors.
+
+Linting can be run with the command:
+```
+npm run test:lint
+```
 
 ## Unit tests
 
@@ -51,3 +62,17 @@ Performance tests are provided by a separate repository [`htbhf-performance-test
 ### Setting the performance tests version number
 
 The application can be configured to run a certain version of `htbhf-performance-tests` by setting a version number in [`test_versions.properties`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/test_versions.properties).
+
+### A11y tests
+
+The application uses [Pa11y](https://pa11y.org/) and [Wiremock](http://wiremock.org/) to run a11y tests.
+
+A11y tests are defined in [`test/a11y/tests` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/test/a11y/tests).
+
+A test is defined as an array of javascript objects with the following schema:
+
+| Property | Type | Description |
+| -------- | ---- | ----------- |
+| `url` | string | URL of page to run a11y test against |
+| `formData` | (requestCookie) => {} | A function that returns data to POST to the server for the page under test. The function has access to the request cookie |
+| `issueChecks` | (url, result) => ?string [] | An array of custom test functions |
