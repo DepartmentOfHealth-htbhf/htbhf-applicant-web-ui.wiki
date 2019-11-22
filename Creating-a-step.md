@@ -10,6 +10,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | template | string | name of the template to render the step |
 | next | (req) => string | [optional] a function that takes an Express JS request object and returns the path for the next step in the journey |
 | sanitize | (config, journey, step) => Express middleware | [optional] middleware for sanitizing the incoming request | 
-| validate | (config, journey, step) => Express middleware | [optional] middleware for validating the incoming request | 
+| validate | (config, journey, step) => Express middleware | [optional] middleware for validating the incoming request |
+| pageContent | ({ translate }) => {} | function that takes a translation function and returns an object containing. All properties in the object are exposed to the step template | 
 
 
