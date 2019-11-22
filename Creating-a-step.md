@@ -4,8 +4,8 @@ Flow based user journeys are composed of one or more **steps**. All steps are lo
 
 Steps are implemented as javascript objects and registered as part of a journey. To create a step, export a javascript object from the `steps` directory that implements the following schema:
 
-| Property  | Type             | Description                                                                     |
-| --------- | ---------------- | ------------------------------------------------------------------------------- |
+| Property | Type | Description |
+| -------- | ---- | ----------- |
 | `path` | string | Path for the last segment of the URL (prefix with `/`) |
 | `template` | string | name of the template to render the step |
 | [`next`](#next) _optional_ | (req) => string | A function that takes an Express JS request object and returns the path for the next step in the journey |
