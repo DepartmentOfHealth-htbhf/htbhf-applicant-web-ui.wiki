@@ -1,33 +1,20 @@
-## Environment variables
-
-Before starting the application or running tests, ensure that the correct environment variables have been set. A list of required environment variables can be found in [`sample.env`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/sample.env).
-
-To run the app locally, duplicate `sample.env` and rename to `.env`. [`dotenv`](https://www.npmjs.com/package/dotenv) will then use the `.env` file to set local environment variables. It is important that `.env` is never committed to the code repository as it may contain sensitive data.
-
 ## System requirements
 
-The application requires [Node JS](https://nodejs.org/en/) and [NPM package manager](https://www.npmjs.com/get-npm) to be installed.
+The application requires [Node JS](https://nodejs.org/en/), [NPM package manager](https://www.npmjs.com/get-npm) and [Redis](https://redis.io/) to be installed.
 
-### Installing Node on OSX
+#### Installing Node on OSX
 
 The best way to install Node JS on OSX is via the [Homebrew package manager](https://formulae.brew.sh/formula/node).
 
-### Managing multiple versions of Node JS
+#### Managing multiple versions of Node JS
 
 [Node Version Manager (NVM)](https://github.com/nvm-sh/nvm) is a useful module for managing multiple versions of Node JS on a single machine.
 
-## Installing dependencies
+### Installing Redis
 
-To install the project dependencies run the following command from the project root:
-```
-npm install
-```
+The application uses Redis for session storage. To run the application locally a local instance of Redis is required to be running.
 
-## Installing Redis
-
-The application uses [Redis](https://redis.io/) for session storage. To run the application locally a local instance of Redis is required to be running.
-
-### Installing and running Redis on OSX
+#### Installing and running Redis on OSX
 
 The best way to install Redis on OSX is via the [Homebrew package manager](https://formulae.brew.sh/formula/redis). To install Redis with Homebrew run:
 ```
@@ -45,6 +32,19 @@ To check the Redis server is running run:
 ```
 redis-cli ping
 ```
+
+## Installing dependencies
+
+To install the project dependencies run the following command from the project root:
+```
+npm install
+```
+
+## Setting environment variables
+
+Before starting the application or running tests, ensure that the correct environment variables have been set. A list of required environment variables can be found in [`sample.env`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/sample.env).
+
+To run the app locally, duplicate `sample.env` and rename to `.env`. [`dotenv`](https://www.npmjs.com/package/dotenv) will then use the `.env` file to set local environment variables. It is important that `.env` is never committed to the code repository as it may contain sensitive data.
 
 ## Running the application
 
