@@ -1,12 +1,12 @@
 * [Design patterns](design-patterns)
-* [Templating](templating)
+* [Templates](templates)
 * [Styles](styles)
 
 ## Design patterns
 
 The application implements the GOV.UK design system. Visit the project website [https://design-system.service.gov.uk](https://design-system.service.gov.uk) for more information and documentation.
 
-## Templating
+## Templates
 
 All templates for rendering the user interface are located in the [`views` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/views).
 
