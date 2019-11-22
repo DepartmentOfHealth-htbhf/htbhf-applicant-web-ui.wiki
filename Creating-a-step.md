@@ -17,5 +17,6 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | isNavigable | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
 | contentSummary | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
 | requestBody | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
+| toggle | string | _optional_ a key for feature toggling the step |
 
 
