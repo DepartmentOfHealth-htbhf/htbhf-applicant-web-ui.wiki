@@ -28,3 +28,20 @@ Custom components should be created as macros inside the [`/views/macros` direct
   </div>
 {% endmacro %}
 ```
+
+## Styles
+
+### Creating custom styles
+
+### Compiling styles
+
+The application implements a basic pipeline for building custom styles by compiling [SASS](https://sass-lang.com/) to CSS.
+
+Styles are compiled by default during the application build process (`npm run build`). To build any custom styles run:
+```
+npm run build:sass
+```
+To watch for changes to SASS files run:
+```
+npm run watch:sass
+```
