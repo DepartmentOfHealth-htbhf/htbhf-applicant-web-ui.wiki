@@ -7,9 +7,13 @@ The application uses Javascript Standard Style. Visit the project website [https
 
 ## Unit tests
 
-The application uses Tape for unit testing, visit [https://github.com/substack/tape](https://github.com/substack/tape) for documentation.
+The application uses (Tape)[https://github.com/substack/tape], (Sinon)[https://sinonjs.org/] and (Proxyquire)[https://github.com/thlorenz/proxyquire] for unit testing.
 
-Unit tests can be started with the command `npm run test:unit`. The application will look for tests in these locations:
+Unit tests are located adjacent to the code that they are testing. All unit tests can be started by running the command:
+```
+npm run test:unit
+```
+The application will look for tests in these locations:
 
 - `./src/config/**/*.test.js`
 - `./src/web/**/*.test.js`
