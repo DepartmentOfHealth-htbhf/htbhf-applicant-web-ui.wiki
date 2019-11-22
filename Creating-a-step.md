@@ -6,8 +6,9 @@ Steps are implemented as javascript objects and registered as part of a journey.
 
 | Property  | Type             | Description                                                                     |
 | --------- | ---------------- | ------------------------------------------------------------------------------- |
-| path      | string           | path for the last segment of the URL (prefix with `/`)                          |
-| template  | string           | name of the template to render the step                                         |
-| next      | (req) => string  | [optional] a function that takes an Express JS request object and returns the path for the next step in the journey |
+| path | string | path for the last segment of the URL (prefix with `/`) |
+| template | string | name of the template to render the step |
+| next | (req) => string | [optional] a function that takes an Express JS request object and returns the path for the next step in the journey |
+| sanitize | (config, journey, step) => Express middleware | middleware for sanitizing the incoming request | 
 
 
