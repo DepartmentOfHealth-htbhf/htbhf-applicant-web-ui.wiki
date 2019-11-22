@@ -21,13 +21,17 @@ The application will look for tests in these locations:
 
 Files containing unit tests must use the naming convention `*.test.js`.
 
-### Acceptance and compatibility tests
+## Acceptance and compatibility tests
 
-Acceptance & compatibility tests are provided by a separate repository (`htbhf-acceptance-tests`)[https://github.com/DepartmentOfHealth-htbhf/htbhf-acceptance-tests].
+Acceptance & compatibility tests are provided by a separate repository [`htbhf-acceptance-tests`](https://github.com/DepartmentOfHealth-htbhf/htbhf-acceptance-tests).
+
+### Setting the acceptance tests version number
 
 The application can be configured to run a certain version of `htbhf-acceptance-tests` by setting a version number in [`test_versions.properties`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/test_versions.properties).
 
-To run a local version of local `htbhf-acceptance-tests`, create a `local_acceptance_tests.properties` file at the root level of the application and specify the version of chromedriver and the location of `htbhf-acceptance-tests` e.g:
+### Running acceptance tests locally
+
+To run a local version of local `htbhf-acceptance-tests`, create a `local_acceptance_tests.properties` file at the root level of the application and specify the version of chromedriver and the location of `htbhf-acceptance-tests`:
 ```
 // local_acceptance_tests.properties
 
