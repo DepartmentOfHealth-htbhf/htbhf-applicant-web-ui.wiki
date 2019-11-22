@@ -4,9 +4,21 @@ Before starting the application or running tests, ensure that the correct enviro
 
 To run the app locally, duplicate `sample.env` and rename to `.env`. [`dotenv`](https://www.npmjs.com/package/dotenv) will then use the `.env` file to set local environment variables. It is important that `.env` is never committed to the code repository as it may contain sensitive data.
 
+## System requirements
+
+The application requires [Node JS](https://nodejs.org/en/) and [NPM package manager](https://www.npmjs.com/get-npm) to be installed.
+
+### Installing Node on OSX
+
+The best way to install Node JS on OSX is via the [Homebrew](https://formulae.brew.sh/formula/node) package manager.
+
+### Managing multiple versions of Node JS
+
+[Node Version Manager (NVM)](https://github.com/nvm-sh/nvm) is a useful module for managing multiple versions of Node JS on a single machine.
+
 ## Installing dependencies
 
-The application requires Node and NPM to be installed. To install the project dependencies run the following command from the project root:
+To install the project dependencies run the following command from the project root:
 ```
 npm install
 ```
@@ -30,3 +42,5 @@ Alternatively the application can be built and run using a single command that u
 ```
 npm run start:dev
 ```
+
+_* N.B. The `build` target is automatically run using the `postinstall` hook defined in (https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/package.json)[`package.json`]. This is useful for building the project during deployment._
