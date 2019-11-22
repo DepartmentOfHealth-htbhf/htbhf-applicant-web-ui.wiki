@@ -1,3 +1,7 @@
+* [Design patterns](design-patterns)
+* [Templating](templating)
+* [Styles](styles)
+
 ## Design patterns
 
 The application implements the GOV.UK design system. Visit the project website [https://design-system.service.gov.uk](https://design-system.service.gov.uk) for more information and documentation.
@@ -29,7 +33,7 @@ Custom components should be created as macros inside the [`/views/macros` direct
 {% endmacro %}
 ```
 
-## Creating custom styles
+## Styles
 
 Custom styles are located in the [`assets/sass` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/assets/sass)
 
