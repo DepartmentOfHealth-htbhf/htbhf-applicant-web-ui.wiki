@@ -6,7 +6,7 @@ Steps are implemented as javascript objects and registered as part of a journey.
 
 | Property  | Type    | Description                                                      |
 | --------- | ------- | ---------------------------------------------------------------- |
-| path      | string  | path for the last segment of the URL (prefix with `/`            |
+| path      | string  | path for the last segment of the URL (prefix with `/`)           |
 | template  | string  | name of a template in the views directory for rendering the step |
 
 
