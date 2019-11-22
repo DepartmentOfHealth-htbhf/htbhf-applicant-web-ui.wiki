@@ -10,7 +10,7 @@ The application requires [Node JS](https://nodejs.org/en/) and [NPM package mana
 
 ### Installing Node on OSX
 
-The best way to install Node JS on OSX is via the [Homebrew](https://formulae.brew.sh/formula/node) package manager.
+The best way to install Node JS on OSX is via the [Homebrew package manager](https://formulae.brew.sh/formula/node).
 
 ### Managing multiple versions of Node JS
 
