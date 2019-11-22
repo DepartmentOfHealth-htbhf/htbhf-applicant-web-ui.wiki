@@ -25,7 +25,26 @@ npm install
 
 ## Installing Redis
 
-The application uses Redis for session storage. To run the application locally a local instance of Redis is required to be running.
+The application uses [Redis](https://redis.io/) for session storage. To run the application locally a local instance of Redis is required to be running.
+
+### Installing and running Redis on OSX
+
+The best way to install Redis on OSX is via the [Homebrew package manager](https://formulae.brew.sh/formula/redis). To install Redis with Homebrew run:
+```
+brew install redis
+```
+To start the Redis server run:
+```
+brew services start redis
+```
+To stop the Redis server run:
+```
+brew services start redis
+```
+To check the Redis server is running run:
+```
+redis-cli ping
+```
 
 ## Running the application
 
