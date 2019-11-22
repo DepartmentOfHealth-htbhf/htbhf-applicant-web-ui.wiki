@@ -15,9 +15,10 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | behaviourForGet | (config, journey, step) => Express middleware | _optional_ middleware that runs when a GET request is sent for the step |
 | behaviourForPost | (config, journey, step) => Express middleware | _optional_ middleware that runs when a POST request is sent for the step |
 | [isNavigable](#isNavigable) | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the step can be navigated to |
-| [contentSummary](#contentSummary) | (req) => {} | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
-| requestBody | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
+| [contentSummary](#contentSummary) | (req) => { key: string, value: string } | _optional_ a function that takes an Express JS request object and returns a summary of the step used when rendering `/check-answers` |
+| [requestBody](#requestBody) | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
 | toggle | string | _optional_ a key for feature toggling the step |
+| shouldInvalidateReview | (req) => boolean | _optional_ a function that takes an Express JS request object and returns a boolean to determine if the application state should be set to IN_PROGRESS | 
 
 ### `next`
 
@@ -92,6 +93,18 @@ Returns an object with `key` and `value` properties used for rendering the claim
   contentSummary: req => ({
     key: 'name',
     value: req.session.claim.name
+  })
+}
+```
+
+### requestBody
+
+Returns an object with key value pairs to be appended to the request body that is sent to the claimant service at the end of the journey e.g:
+```
+{
+  ...
+  requestBody: session => ({
+    name: session.claim.name
   })
 }
 ```
