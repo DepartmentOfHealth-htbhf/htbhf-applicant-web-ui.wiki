@@ -19,4 +19,5 @@ Steps are implemented as javascript objects and registered as part of a journey.
 | requestBody | (session) => {} | _optional_ a function that takes the active session and returns key value pairs to be appended to the request to the claimant service |
 | toggle | string | _optional_ a key for feature toggling the step |
 
+### `next`
 
