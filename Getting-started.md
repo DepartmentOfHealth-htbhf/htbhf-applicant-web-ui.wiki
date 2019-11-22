@@ -43,4 +43,4 @@ Alternatively the application can be built and run using a single command that u
 npm run start:dev
 ```
 
-_* N.B. The `build` target is automatically run using the `postinstall` hook defined in [`package.json`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/package.json). This is useful for building the project during deployment._
+_* N.B. The `build` target is automatically run in the `postinstall` hook defined in [`package.json`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/package.json). This is useful for building the project during deployment._
