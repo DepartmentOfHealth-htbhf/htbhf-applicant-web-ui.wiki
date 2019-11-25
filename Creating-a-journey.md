@@ -30,7 +30,7 @@ module.exports.JOURNEYS = [..., MY_JOURNEY]
 
 ### `pathPrefix`
 
-A unique URL segment to prefix step paths when the journey routes are registered. Must start with `/`. This allows reuse of steps across multiple journeys:
+A unique URL segment to prefix step paths when the journey routes are registered. Must start with `/`. This allows each journey to have a unique URL and enables reuse of steps across multiple journeys:
 
 ```
 // steps/my-step.js
