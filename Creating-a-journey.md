@@ -22,7 +22,7 @@ const MY_JOURNEY = {
   name: 'my-journey',
   pathPrefix: '/my-journey',
   endpoint: '/v2/claims',
-  steps: [name, nationalInsuranceNumber]
+  steps: [name, nationalInsuranceNumber, emailAddress]
 }
 
 module.exports.JOURNEYS = [..., MY_JOURNEY]
