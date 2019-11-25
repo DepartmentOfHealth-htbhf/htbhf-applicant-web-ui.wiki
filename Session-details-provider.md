@@ -10,6 +10,7 @@ cf push -f src/test/session-details-provider/session-details-manifest.yml \
     --var session_secret=ReplaceWithTheRealSessionSecret \
     --var session_details_host_name=apply-for-healthy-start-staging.london.cloudapps.digital
 ```
-(It is deployed by the CD scripts during testing against the staging environment).
+The session details app has been manually pushed to the staging environment using the above command to allow testers to manually complete applications in the Staging environment (which uses a test Notify API key and does not send emails/texts).
+(The session details app is deployed automatically by the CD scripts during testing against the staging environment, then torn down again afterwards). 
 
 During local testing the app is started by the `test:session-details` script in `package.json`.
