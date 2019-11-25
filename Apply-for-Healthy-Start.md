@@ -21,6 +21,7 @@ This is the developer's guide for working with the “Apply for Healthy Start”
 * [Acceptance and compatibility tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#acceptance-and-compatibility-tests)
 * [Performance tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#performance-tests)
 * [A11y tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#a11y-tests)
+* [Session details provider](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Session-details-provider)
 
 ## [User interface](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface)
 
