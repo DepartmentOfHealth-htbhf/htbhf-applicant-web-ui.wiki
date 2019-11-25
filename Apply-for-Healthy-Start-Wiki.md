@@ -9,6 +9,10 @@ This is the developer's guide for working with the “Apply for Healthy Start”
 
 ## [Application structure](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Application-structure)
 
+* [Defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step)
+* [Defining a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey)
+* [Journey flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control)
+
 ## [Testing the application](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application)
 
 * [Linting](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#linting)
@@ -22,9 +26,3 @@ This is the developer's guide for working with the “Apply for Healthy Start”
 * [Design patterns](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface#design-patterns)
 * [Templates](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface#templates)
 * [Styles](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface#styles)
-
-## Journeys, steps and flow control
-
-* [Defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step)
-* [Defining a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey)
-* [Journey flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control)
