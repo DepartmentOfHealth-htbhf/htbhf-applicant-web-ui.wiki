@@ -3,10 +3,10 @@ Each user [journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-
 The application has three components that govern flow control:
 
 * Journey definition
-* Journey middleware
+* [Journey middleware](journey-middleware)
 * State machine
 
-## [Journey middleware](journey-middleware)
+## Journey middleware
 
 A [set of middleware](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/flow-control/middleware) is applied to each route registered for a journey. Every time a journey route is requested the request is piped through this middleware.
 
