@@ -16,6 +16,13 @@ The best way to install Node JS on OSX is via the [Homebrew package manager](htt
 brew install node
 ```
 
+#### Installing Node on Linux
+
+To install Node on Linux run:
+```
+sudo apt install nodejs
+```
+
 #### Managing multiple versions of Node JS
 
 [Node Version Manager (NVM)](https://github.com/nvm-sh/nvm) is a useful module for managing multiple versions of Node JS on a single machine.
@@ -41,6 +48,13 @@ brew services stop redis
 To check the Redis server is running run:
 ```
 redis-cli ping
+```
+
+#### Installing Redis on Linux
+
+To install Redis on Linux run:
+```
+sudo apt install redis-server
 ```
 
 ## Installing dependencies
