@@ -18,7 +18,7 @@ There are two types of journey middleware:
 
 ### Constant middleware
 
-This middleware is always applied to every route.
+This middleware is not configurable and always applied to every route.
 
 ### Optional middleware
 
