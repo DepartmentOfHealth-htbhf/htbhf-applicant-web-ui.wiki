@@ -4,7 +4,7 @@ The application has three components that govern flow control:
 
 * [Journey definition](#journey-definition)
 * [Journey middleware](journey-middleware)
-* State machine
+* [State machine](#state-machine)
 
 ## Journey definition
 
@@ -39,3 +39,13 @@ This middleware is not configurable and always applied to every route.
 ### Optional middleware
 
 This middleware is defined when a step is registered and enables unique behaviour for each step. This middleware is optional for each step. See [defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step) for more information.
+
+## State machine
+
+A journey has a lifecycle that consists of three possible states:
+
+- `IN_PROGRESS`
+- `IN_REVIEW`
+- `COMPLETED`
+
+When a journey route is requested, the middleware will query the state machine to find out what actions are allowed given the active state of the journey. The state machine in turn accesses the session to return a suitable response to the calling code.
