@@ -1,6 +1,6 @@
-* [Design patterns](design-patterns)
-* [Templates](templates)
-* [Styles](styles)
+* [Design patterns](#design-patterns)
+* [Templates](#templates)
+* [Styles](#styles)
 
 ## Design patterns
 
