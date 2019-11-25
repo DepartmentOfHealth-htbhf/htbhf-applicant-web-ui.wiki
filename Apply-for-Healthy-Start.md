@@ -12,6 +12,7 @@ This is the developer's guide for working with the “Apply for Healthy Start”
 * [Defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step)
 * [Defining a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey)
 * [Journey flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control)
+* [Feature toggle](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Feature-toggle)
 
 ## [Testing the application](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application)
 
