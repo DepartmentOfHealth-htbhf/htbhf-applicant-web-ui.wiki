@@ -2,9 +2,25 @@ Each user [journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-
 
 The application has three components that govern flow control:
 
-* Journey definition
+* [Journey definition](#journey-definition)
 * [Journey middleware](journey-middleware)
 * State machine
+
+## Journey definition
+
+[Registering a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Creating-a-journey) defines a sequence of path that forms the basis of the journey's flow control. The order of steps defined on the journey dictates the order that a user must follow to progress through the application.
+
+The flow control of each journey is independent of any other registered journey.
+
+### Constant journey paths
+
+Three routes are defined by default when a journey definition is registered:
+
+* `/check-answers`
+* `/terms-and-conditions`
+* `/confirm`
+
+These paths are also prefixed using the journey [`pathPrefix`](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey#pathPrefix) property when a journey is registered.
 
 ## Journey middleware
 
