@@ -11,8 +11,14 @@ This is the developer's guide for working with the “Apply for Healthy Start”
 
 ## [Testing the application](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application)
 
-* [Linting](#linting)
-* [Unit tests](#unit-tests)
-* [Acceptance and compatibility tests](#acceptance-and-compatibility-tests)
-* [Performance tests](#performance-tests)
-* [A11y tests](#a11y-tests)
+* [Linting](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#linting)
+* [Unit tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#unit-tests)
+* [Acceptance and compatibility tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#acceptance-and-compatibility-tests)
+* [Performance tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#performance-tests)
+* [A11y tests](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Testing-the-application#a11y-tests)
+
+## [User interface](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface)
+
+* [Design patterns](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface#design-patterns)
+* [Templates](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface#templates)
+* [Styles](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface#styles)
