@@ -7,10 +7,18 @@ The application implements [Nunjucks](https://mozilla.github.io/nunjucks/) for r
 The application has three component parts that enable a user to complete an application:
 
 ### Steps
-[Defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step)
+
+Steps define individual pages of the application that allows a user to enter a discrete set of information. A step specifies how a page of the application should behave.
+
+Find out more about [defining a step](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step).
 
 ### Journeys
-[Defining a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey)
+
+Journeys are a collection of steps that define how a user navigates through the application.
+
+Find out more about [defining a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-journey).
 
 ### Flow control
-[Understanding flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control)
+Each user journey is subject to strict flow control rules that determine how a user can move through the application.
+
+Find out more about [journey flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control)
