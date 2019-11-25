@@ -81,13 +81,10 @@ A page object is defined using the following schema:
 
 The `issueChecks` property should be an array of issue checking functions that take the following format:
 ```
-{
- ...
- issueChecks: [
-   (url, result) => result.documentTitle !== EXPECTED_TITLE
-     ? `Expected title to be ${EXPECTED_TITLE}, instead got ${result.documentTitle}`
-     : null
-    ]
+function myIssueCheck (url, result) {
+  return result.documentTitle !== EXPECTED_TITLE
+    ? `Expected title to be ${EXPECTED_TITLE}, instead got ${result.documentTitle}`
+    : null
 }
 ```
 A checker function has access to the URL under test and the result object created by Pa11y. Returning a string will cause the test to record an a11y issue. If `null` is returned then no issue is recorded.
