@@ -2,7 +2,7 @@ The application is built using [Express JS](https://expressjs.com/), a web frame
 
 The application implements [Nunjucks](https://mozilla.github.io/nunjucks/) for rendering views. For more information on the UI see the [user interface](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/User-interface) page of the wiki.
 
-## Understanding steps, Journeys and flow control
+## Understanding steps, journeys and flow control
 
 The application has three component parts that enable a user to complete an application:
 
