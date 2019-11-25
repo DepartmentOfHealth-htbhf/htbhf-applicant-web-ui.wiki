@@ -48,4 +48,36 @@ A journey has a lifecycle that consists of three possible states:
 - `IN_REVIEW`
 - `COMPLETED`
 
-When a journey route is requested, the middleware will query the state machine to find out what actions are allowed given the active state of the journey. The state machine in turn accesses the session to return a suitable response to the calling code.
+When a journey route is requested, the middleware will query the [state machine](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/flow-control/state-machine) to find out what actions are allowed given the active state of the journey. The state machine in turn accesses the session to return a suitable response to the calling code.
+
+The state machine has 6 valid actions:
+
+- `GET_NEXT_PATH`
+- `IS_PATH_ALLOWED`
+- `GET_NEXT_ALLOWED_PATH`
+- `SET_NEXT_ALLOWED_PATH`
+- `INCREMENT_NEXT_ALLOWED_PATH`
+- `INVALIDATE_REVIEW`
+
+These actions are dispatched at various points during the request / response pipeline to determine the flow control of the journey.
+
+### Directly setting state for a journey
+
+Custom middleware should not need to set the state of the journey directly. The properties available on the step schema provides an API that abstracts knowledge of the state machine away from the step.
+
+It is however possible to set the state of the journey directly from optional step middleware:
+
+```
+// steps/my-step.js
+const { stateMachine, states } = require('./flow-control')
+
+// Only implement if absolutely necessary
+const myStep = {
+  ...
+  behaviourForPost: (config, journey, step) => (req, res, next) => {
+    stateMachine.setState(states.IN_PROGRESS, req, journey)
+    next()
+  }
+}
+```
+ 
