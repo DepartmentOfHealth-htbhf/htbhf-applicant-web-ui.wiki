@@ -63,9 +63,9 @@ These actions are dispatched at various points during the request / response pip
 
 ### Directly setting state for a journey
 
-Custom middleware should not need to set the state of the journey directly. The properties available on the step schema provides an API that abstracts knowledge of the state machine away from the step.
+Custom middleware should not call the state machine directly. This is the domain of the constant middleware. The [step schema](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Defining-a-step#schema) provides an API that abstracts knowledge of the state machine away from the step's optional middleware.
 
-It is however possible to set the state of the journey directly from optional step middleware:
+It is however possible to call the state machine or set the state of the journey directly from a step's optional middleware:
 
 ```
 // steps/my-step.js
