@@ -1,4 +1,4 @@
-This is the developer's guide for working with the “Apply for Healthy Start” applicant web UI. Use the links below to understand how to work with the application
+This is the developer's guide for working with the “Apply for Healthy Start” applicant web UI. Use the links below to understand how to work with the application.
 
 ## [Getting started](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Getting-started)
 
