@@ -21,4 +21,4 @@ Find out more about [defining a journey](https://github.com/DepartmentOfHealth-h
 ### Flow control
 Each user journey is subject to strict flow control rules that determine how a user can move through the application.
 
-Find out more about [journey flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control)
+Find out more about [journey flow control](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Journey-flow-control).
