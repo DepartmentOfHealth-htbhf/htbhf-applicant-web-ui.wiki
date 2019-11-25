@@ -8,7 +8,7 @@ The application has three components that govern flow control:
 
 ## Journey definition
 
-[Registering a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Creating-a-journey) defines a sequence of path that forms the basis of the journey's flow control. The order of steps defined on the journey dictates the order that a user must follow to progress through the application.
+[Registering a journey](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Creating-a-journey) defines a sequence of path that forms the basis of the journey's flow control. The order of steps defined on the journey dictates the order that a user must progress through the application.
 
 The flow control of each journey is independent of any other registered journey.
 
