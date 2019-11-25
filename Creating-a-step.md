@@ -1,4 +1,4 @@
-Flow based user journeys are composed of one or more **steps**. All steps are located in the [`steps` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/steps).
+Flow based user [journeys](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/wiki/Creating-a-journey) are composed of one or more **steps**. All steps are located in the [`steps` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/routes/application/steps).
 
 ## Schema
 
