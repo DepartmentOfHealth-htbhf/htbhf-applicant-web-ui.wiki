@@ -26,6 +26,7 @@ const MY_JOURNEY = {
 }
 
 module.exports.JOURNEYS = [..., MY_JOURNEY]
+```
 
 ### `pathPrefix`
 
