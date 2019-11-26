@@ -47,3 +47,14 @@ const myRouteHandler = (req, res) => {
 // views/my-template.njk
 <p>{{ myLocalisedString }}</p>
 ```
+
+## Translating blocks of content
+
+Defining long blocks of content as localised strings is not always practical. To translate a long block of content it is easier to use the `language` variable available to all templates to include the correct template partial for the active locale:
+
+```
+// views/my-template.njk
+{% include "locales/" + language + "/long-content-block.njk" %}
+```
+ 
+This approach allows content to be defined as blocks of HTML for individual locales.
