@@ -18,14 +18,14 @@ const { wrapError } = require('./errors')
 const myMiddleware = (req, res, next) => {
   try {
     someOperationThatMightFail()
-    next()
   } catch (error) {
-    next(wrapError({
+    return next(wrapError({
       cause: error,
       message: 'Error performing my operation that could fail',
       statusCode: 500
     }))
   }
+  return next()
 }
 ```
 
