@@ -8,7 +8,7 @@ The application implements a [custom error formatter](https://github.com/Departm
 | -------- | ---- | ----------- |
 | `cause` | Error | A javascript `Error` object |
 | `message` | string | A custom message to give context to the error |
-| statusCode | number | A valid HTTP status code indicating the reason for the error |
+| `statusCode` | number | A valid HTTP status code indicating the reason for the error |
 
 An example of using the error formatter in a middleware function:
 
