@@ -1,0 +1,1 @@
+The application uses [Winston](https://github.com/winstonjs/winston) to log errors. Uncaught errors are logged and handled by the [global error handlers](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/blob/master/src/web/server/error-handlers.js).
