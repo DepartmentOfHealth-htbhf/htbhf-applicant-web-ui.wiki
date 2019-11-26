@@ -15,4 +15,35 @@ i18next
 
 ## Rendering static text
 
-Instead of declaring static text directly in the view templates, translated strings are passed to the view at render. These translations are stored as JSON objects in the [`server/locales` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/server/locales).
+Instead of declaring static text directly in the view templates, localised strings are passed to the view at render. These translations are stored as JSON objects in the [`server/locales` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/server/locales).
+
+To render a localised string in a view: 
+
+### 1. Define the string in the appropriate JSON file
+
+```
+// server/locales/en/common.json
+{
+ ...
+ "myLocalisedString": "A localised string"
+}
+```
+
+### 2. Pass the string to the view as a variable
+
+```
+// routes/my-route-handler.js
+const myRouteHandler = (req, res) => {
+ ...
+ res.render('my-template', {
+   myLocalisedString: req.t('myLocalisedString')
+ })
+}
+```
+
+### 3. Reference the localised variable in the view template
+
+```
+// views/my-template.njk
+<p>{{ myLocalisedString }}</p>
+```
