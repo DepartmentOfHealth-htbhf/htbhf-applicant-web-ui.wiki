@@ -1,0 +1,1 @@
+The app uses [`i18next`](https://github.com/i18next/i18next) for translating content.
