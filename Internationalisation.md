@@ -55,6 +55,9 @@ Defining long blocks of content as localised strings is not always practical. To
 ```
 // views/my-template.njk
 {% include "locales/" + language + "/long-content-block.njk" %}
+
+// views/locales/en/long-content-block.njk
+<p>My static text for a long content block ...<p>
 ```
  
 This approach allows content to be defined as blocks of HTML for individual locales.
