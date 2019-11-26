@@ -9,7 +9,7 @@ To enable translations for a locale, add the ISO language code to the `whitelist
 i18next
   .init({
     whitelist: ['en', 'cy'],
-      ...
+    ...
   })
 ```
 
