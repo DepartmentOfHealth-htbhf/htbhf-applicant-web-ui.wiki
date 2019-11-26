@@ -15,7 +15,7 @@ i18next
 
 ## Rendering static text
 
-Instead of declaring static text directly in the view templates, localised strings are passed to the view at render. These translations are stored as JSON objects in the [`server/locales` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/server/locales).
+Instead of declaring static text directly in the view templates, localised strings are passed to the view at render. Translations are stored as JSON objects in the [`server/locales` directory](https://github.com/DepartmentOfHealth-htbhf/htbhf-applicant-web-ui/tree/master/src/web/server/locales).
 
 To render a localised string in a view: 
 
