@@ -18,7 +18,7 @@ The application uses the Nunjucks templating language to implement the GOV.UK de
 
 #### GOV.UK design system components
 
-GOV.UK provide Nunjucks implementations for all of the design system components. When developing templates it is advisable to always implement the Nunjucks version of a component i.e. avoid using the plain HTML implementation where possible. This abstracts component implementation detail away from the application (where possible) and facilitates upgrading the GOV.UK design system.
+GOV.UK provide Nunjucks implementations for all of the design system components. When developing templates it is advisable to always implement the Nunjucks version of a component i.e. avoid using the plain HTML implementation where possible. This abstracts component implementation detail away from the application and facilitates upgrading the GOV.UK design system.
 
 #### Custom components
 
